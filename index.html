@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <div>
+            <h1>StudyFlow</h1>
+            <p>Plan smart. Study better.</p>
+        </div>
+
+        <div class="date" id="today"></div>
+    </header>
+
+    <section class="welcome">
+        <h2>Welcome, Student! 👋</h2>
+        <p>Let's make today productive.</p>
+    </section>
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <h3>Total Tasks</h3>
+            <p id="totalTasks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed</h3>
+            <p id="completedTasks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending</h3>
+            <p id="pendingTasks">0</p>
+        </div>
+
+    </section>
+
+    <section class="task-section">
+
+        <h2>My Study Tasks</h2>
+
+        <form id="taskForm">
+
+            <input type="text"
+                   id="taskTitle"
+                   placeholder="Enter study task"
+                   required>
+
+            <input type="text"
+                   id="taskSubject"
+                   placeholder="Subject"
+                   required>
+
+            <input type="date"
+                   id="taskDate"
+                   required>
+
+            <button type="submit">Add Task</button>
+
+        </form>
+
+        <div id="taskList"></div>
+
+    </section>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
